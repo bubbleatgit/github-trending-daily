@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "type": "weekly",
+  "repos": [
+    {
+      "name": "backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 15727,
+      "forks": 1459,
+      "todayStars": 1370,
+      "url": "https://github.com/backnotprop/plannotator",
+      "avatar": ""
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 14450,
+      "forks": 1759,
+      "todayStars": 2387,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "avatar": ""
+    },
+    {
+      "name": "GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars": 11817,
+      "forks": 825,
+      "todayStars": 1662,
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "avatar": ""
+    },
+    {
+      "name": "n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars": 5328,
+      "forks": 780,
+      "todayStars": 2065,
+      "url": "https://github.com/n8n-io/nod",
+      "avatar": ""
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars": 57297,
+      "forks": 4686,
+      "todayStars": 1958,
+      "url": "https://github.com/alibaba/open-code-review",
+      "avatar": ""
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 77648,
+      "forks": 6971,
+      "todayStars": 4898,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "avatar": ""
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 59861,
+      "forks": 4842,
+      "todayStars": 1061,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "avatar": ""
+    },
+    {
+      "name": "tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars": 9111,
+      "forks": 1564,
+      "todayStars": 1220,
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "avatar": ""
+    },
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": 22185,
+      "forks": 2160,
+      "todayStars": 1035,
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "avatar": ""
+    },
+    {
+      "name": "meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 33926,
+      "forks": 2647,
+      "todayStars": 1803,
+      "url": "https://github.com/meta/astryx",
+      "avatar": ""
+    },
+    {
+      "name": "pookjw/HermesEnabler",
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "stars": 2650,
+      "forks": 213,
+      "todayStars": 251,
+      "url": "https://github.com/pookjw/HermesEnabler",
+      "avatar": ""
+    },
+    {
+      "name": "we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars": 18477,
+      "forks": 1602,
+      "todayStars": 1190,
+      "url": "https://github.com/we-promise/sure",
+      "avatar": ""
+    },
+    {
+      "name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 55112,
+      "forks": 3920,
+      "todayStars": 1465,
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "avatar": ""
+    },
+    {
+      "name": "dream-num/univer",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "stars": 32174,
+      "forks": 2864,
+      "todayStars": 1068,
+      "url": "https://github.com/dream-num/univer",
+      "avatar": ""
+    },
+    {
+      "name": "kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 12744,
+      "forks": 1038,
+      "todayStars": 3016,
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "avatar": ""
+    }
+  ]
+}
