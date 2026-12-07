@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "type": "daily",
+  "repos": [
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 54536,
+      "forks": 6291,
+      "todayStars": 1170,
+      "url": "https://github.com/Niko1221/Strata",
+      "avatar": ""
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91808,
+      "forks": 39745,
+      "todayStars": 276,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "avatar": ""
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "No description available",
+      "language": "Python",
+      "stars": 21543,
+      "forks": 3169,
+      "todayStars": 427,
+      "url": "https://github.com/andrewyng/openworker",
+      "avatar": ""
+    },
+    {
+      "name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24818,
+      "forks": 2454,
+      "todayStars": 306,
+      "url": "https://github.com/jundot/omlx",
+      "avatar": ""
+    },
+    {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3553,
+      "forks": 658,
+      "todayStars": 304,
+      "url": "https://github.com/jesdga95/basalt",
+      "avatar": ""
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32695,
+      "forks": 2827,
+      "todayStars": 702,
+      "url": "https://github.com/Infisical/infisical",
+      "avatar": ""
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61439,
+      "forks": 5121,
+      "todayStars": 405,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "avatar": ""
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7554,
+      "forks": 674,
+      "todayStars": 2723,
+      "url": "https://github.com/RinDig/icm-architect",
+      "avatar": ""
+    },
+    {
+      "name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81766,
+      "forks": 7764,
+      "todayStars": 476,
+      "url": "https://github.com/unslothai/unsloth",
+      "avatar": ""
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19571,
+      "forks": 1471,
+      "todayStars": 1056,
+      "url": "https://github.com/thesysdev/openui",
+      "avatar": ""
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3658,
+      "forks": 7505,
+      "todayStars": 357,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "avatar": ""
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7970,
+      "forks": 1603,
+      "todayStars": 73,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatar": ""
+    }
+  ]
+}
