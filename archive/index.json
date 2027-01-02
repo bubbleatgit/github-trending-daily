@@ -1,6 +1,10 @@
 {
   "daily": [
     {
+      "date": "2027-01-02",
+      "path": "archive/daily/trending_2027-01-02.json"
+    },
+    {
       "date": "2027-01-01",
       "path": "archive/daily/trending_2027-01-01.json"
     },
